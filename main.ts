@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const entry = "Sorry I'm late: my train was perfectly on time — I was just on a different train, also on time, going the wrong way.";
+const entry = "Sorry I'm late: my train ran perfectly on time. So did the one I actually boarded — it just went the wrong way, punctually.";
 
 const cap = 180;
 if (entry.length === 0 || entry.length > cap) {
